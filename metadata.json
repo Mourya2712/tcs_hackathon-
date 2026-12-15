@@ -1,0 +1,6 @@
+{
+  "name": "FactoryGuard AI",
+  "description": "AI-enabled production disruption early warning system that detects manufacturing risks, prioritizes alerts transparently, and generates evidence-based operational recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
